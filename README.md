@@ -2,7 +2,9 @@
 
 A Python agent that receives a task in plain language, such as "find a wireless mouse and add it to the cart", and carries it out on an online shop it has never seen. I built it for my BSc dissertation, *Design and Evaluation of an AI Agent for Autonomous Interaction with Unseen E-Commerce Websites* (University for the Creative Arts / Berlin School of Business and Innovation, 2026).
 
-> This page describes the project. The full source code is not included; one excerpt is shown below.
+**[Read the dissertation](dissertation.pdf)** (PDF, 65 pages)
+
+> This page summarises the project. The full source code is not included; one excerpt is shown below.
 
 ## The question
 
@@ -77,6 +79,8 @@ I tested on ten live websites.
 | View Details | no restriction |
 
 **What these results do not show:** the API budget limited the number of runs, so there is no statistical significance test, and ten websites are too few to generalise. The agent does not handle several tabs, pop-ups or CAPTCHAs.
+
+**Known inconsistency:** in the filtering test on a synthetic page (section 4.3.1), Table 4.2 says 4 elements were kept, while the text says all 6 meaningful elements were.
 
 ## Stack
 
